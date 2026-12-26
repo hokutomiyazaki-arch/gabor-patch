@@ -1,5 +1,5 @@
 // Service Worker for ガボールパッチ視力回復トレーニング
-const CACHE_NAME = 'gabor-patch-v1.0.1';
+const CACHE_NAME = 'gabor-patch-v1.0.1-gate1';
 const CACHE_VERSION = '1.0.0';
 
 // キャッシュするファイルリスト
